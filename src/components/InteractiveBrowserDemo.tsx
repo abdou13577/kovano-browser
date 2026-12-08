@@ -165,7 +165,7 @@ export const InteractiveBrowserDemo: React.FC<Props> = ({ copy }) => {
           <div className="relative z-10 flex items-center justify-between px-3.5 pt-2.5 pb-1.5 gap-3">
             <div className="flex items-center gap-1.5 min-w-0">
               <div className="flex items-center gap-2 px-3.5 py-1.5 rounded-t-xl bg-[#0B1228]/85 border border-b-0 border-sky-300/25 text-xs font-semibold text-white">
-                <img src="/kovano-logo.png" alt="" className="w-4 h-4 rounded-full" />
+                <img src={`${import.meta.env.BASE_URL}kovano-logo.png`} alt="" className="w-4 h-4 rounded-full" />
                 <span className="truncate">Kovano Start Page</span>
               </div>
               <div className="hidden sm:flex items-center gap-1.5 px-3 py-1.5 rounded-t-xl bg-white/[0.05] text-xs text-slate-300">
@@ -214,7 +214,7 @@ export const InteractiveBrowserDemo: React.FC<Props> = ({ copy }) => {
         <div className="relative px-5 sm:px-10 py-8 sm:py-10 bg-[radial-gradient(80%_70%_at_50%_0%,rgba(37,99,235,0.22),transparent_70%),#070B19]">
           <div className="max-w-xl mx-auto text-center">
             <div className="inline-flex items-center gap-2.5 mb-4">
-              <img src="/kovano-logo.png" alt="Kovano Browser" className="w-10 h-10 rounded-full shadow-lg shadow-sky-500/25" />
+              <img src={`${import.meta.env.BASE_URL}kovano-logo.png`} alt="Kovano Browser" className="w-10 h-10 rounded-full shadow-lg shadow-sky-500/25" />
               <span className="text-xl font-extrabold tracking-tight text-white">Kovano</span>
             </div>
 

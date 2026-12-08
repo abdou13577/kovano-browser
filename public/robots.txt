@@ -13,4 +13,4 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
-Sitemap: https://kovanobrowser.com/sitemap.xml
+Sitemap: https://abdou13577.github.io/kovano-browser/sitemap.xml

@@ -83,7 +83,7 @@ export default function App() {
         <div className="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
           <a href="#" className="flex items-center gap-2.5 group">
             <img
-              src="/kovano-logo.png"
+              src={`${import.meta.env.BASE_URL}kovano-logo.png`}
               alt="Kovano Browser"
               className="w-9 h-9 rounded-full shadow-md shadow-sky-500/25 group-hover:scale-105 transition-transform"
             />
@@ -489,7 +489,7 @@ export default function App() {
       <footer className="border-t border-white/[0.07] py-10 px-4 sm:px-6">
         <div className="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
           <div className="flex items-center gap-2.5">
-            <img src="/kovano-logo.png" alt="" className="w-7 h-7 rounded-full" />
+            <img src={`${import.meta.env.BASE_URL}kovano-logo.png`} alt="" className="w-7 h-7 rounded-full" />
             <div>
               <div className="font-bold text-slate-200">Kovano Browser 2.0</div>
               <div>{c.footer.tagline}</div>
