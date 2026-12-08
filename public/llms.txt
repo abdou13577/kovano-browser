@@ -1,0 +1,16 @@
+# Kovano Browser 2.0
+
+> Fast, private, luxury desktop web browser built on standalone Chromium 161 C++ for Windows 10 & 11 (macOS coming soon).
+
+## Key Features
+- **Kovano Living Sky**: Native C++ 24fps animated weather titlebar synced with your real-time local weather (rain, storm lightning, drifting snow, clouds, sunny glow, starry nights).
+- **Kovano Shield & C++ Anti-Tracking URL Cleaner**: Blocks ads, YouTube pre-roll & in-video sponsors (SponsorBlock), and strips tracking parameters (`fbclid`, `gclid`, `utm_*`, `igshid`) at 0ms latency.
+- **1-Click Private Search Switcher**: Switch instantly between Google, DuckDuckGo (Zero-Tracking), and Perplexity AI directly from the Start Page.
+- **Kovano Unpack (Built-in Archive Extractor)**: Preview, extract, and manage `.zip`, `.rar`, `.7z`, and `.tar.gz` archives directly inside the browser with Zip-Slip security protection — no WinRAR required.
+- **VideoPro Engine**: 400% volume booster, 5-preset audio EQ, Smart Soft-Resume Fade-In (eliminates audio spikes on resume), 4x playback speed, A-B loop, PiP, and HD frame capture.
+- **Kovano Drop**: Instant Phone ↔ PC file, photo, and video transfer via QR code over 5G/4G or local Wi-Fi.
+- **Native C++ Dark Mode, AI Side Panel, Pro 3-Mode Screenshot, PIN Tab Lock & Built-in PDF Reader**.
+
+## Download
+- Direct Windows 10/11 64-bit Installer (v6.5.0): Available on the official download page.
+- Microsoft Store (Verified): https://apps.microsoft.com/detail/9nxh124flxfz

@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  body {
+    background-color: #050814;
+    color: #F2F6FF;
+    font-family: "Plus Jakarta Sans", "Segoe UI Variable", "Noto Sans Arabic", system-ui, sans-serif;
+    overflow-x: hidden;
+  }
+}
+
+.glass-panel {
+  background: linear-gradient(180deg, rgba(16, 24, 48, 0.78), rgba(9, 14, 30, 0.88));
+  border: 1px solid rgba(148, 197, 255, 0.14);
+  backdrop-filter: blur(22px);
+  -webkit-backdrop-filter: blur(22px);
+}
+
+.glass-card {
+  background: linear-gradient(160deg, rgba(17, 26, 54, 0.72), rgba(9, 14, 30, 0.86));
+  border: 1px solid rgba(148, 197, 255, 0.12);
+  transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.glass-card:hover {
+  border-color: rgba(56, 189, 248, 0.36);
+  transform: translateY(-2px);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45), 0 0 0 1px rgba(56, 189, 248, 0.12);
+}
+
+.aurora-glow {
+  background:
+    radial-gradient(60% 45% at 50% 0%, rgba(56, 189, 248, 0.2), transparent 72%),
+    radial-gradient(45% 40% at 85% 18%, rgba(99, 102, 241, 0.16), transparent 70%),
+    radial-gradient(40% 35% at 15% 22%, rgba(46, 230, 214, 0.11), transparent 70%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .glass-card:hover {
+    transform: none;
+  }
+}
