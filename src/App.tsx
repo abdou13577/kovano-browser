@@ -483,6 +483,60 @@ export default function App() {
             </div>
           </div>
         </section>
+        {/* ALSO BY THE CREATOR — AUTOVIBE SPOTLIGHT */}
+        <section className="pb-16 px-4 sm:px-6">
+          <div className="max-w-5xl mx-auto">
+            <div className="glass-panel rounded-3xl p-6 sm:p-8 flex flex-col sm:flex-row items-center justify-between gap-6 border-amber-400/25">
+              <div className="flex items-center gap-4 text-center sm:text-start flex-col sm:flex-row">
+                <div className="w-14 h-14 rounded-2xl bg-gradient-to-br from-amber-400/20 to-cyan-500/20 border border-amber-300/35 grid place-items-center shrink-0 overflow-hidden">
+                  <img
+                    src="https://www.google.com/s2/favicons?sz=128&domain=autovibe-app.com"
+                    alt="AutoVibe"
+                    className="w-9 h-9 rounded-lg object-contain"
+                  />
+                </div>
+                <div>
+                  <div className="text-[11px] font-extrabold uppercase tracking-wider text-amber-300">
+                    {lang === 'ar'
+                      ? 'من نفس المطوّر · شريك رسمي'
+                      : lang === 'de'
+                        ? 'VOM SELBEN ENTWICKLER'
+                        : lang === 'fr'
+                          ? 'PAR LE MÊME CRÉATEUR'
+                          : 'ALSO BY THE CREATOR'}
+                  </div>
+                  <h3 className="text-lg sm:text-xl font-extrabold text-white mt-0.5">
+                    {lang === 'ar'
+                      ? 'AutoVibe — سوق السيارات وقطع الغيار و Reels'
+                      : lang === 'de'
+                        ? 'AutoVibe — Marktplatz für Autos, Ersatzteile & Reels'
+                        : lang === 'fr'
+                          ? 'AutoVibe — Voitures, Pièces Auto & Reels'
+                          : 'AutoVibe — Cars, Spare Parts & Automotive Reels'}
+                  </h3>
+                  <p className="text-xs sm:text-sm text-slate-300/85 mt-1">
+                    {lang === 'ar'
+                      ? 'اكتشف السيارات المستعملة وقطع الغيار ومقاطع الفيديو القصيرة — مدمج بضغطة واحدة داخل Kovano Browser.'
+                      : lang === 'de'
+                        ? 'Entdecke Gebrauchtwagen, Ersatzteile und kurze Auto-Reels — direkt in Kovano Browser integriert.'
+                        : lang === 'fr'
+                          ? 'Découvrez voitures d’occasion, pièces détachées et Reels auto — intégré dans Kovano Browser.'
+                          : 'Discover used cars, spare parts, and short automotive Reels — featured inside Kovano Browser.'}
+                  </p>
+                </div>
+              </div>
+              <a
+                href="https://autovibe-app.com/"
+                target="_blank"
+                rel="noopener"
+                className="shrink-0 inline-flex items-center gap-2 h-11 px-6 rounded-xl bg-gradient-to-r from-amber-500 to-orange-500 text-slate-950 font-extrabold text-sm shadow-lg shadow-amber-500/25 hover:brightness-110 transition-all"
+              >
+                <span>{lang === 'ar' ? 'زيارة AutoVibe' : lang === 'de' ? 'AutoVibe öffnen' : lang === 'fr' ? 'Ouvrir AutoVibe' : 'Visit AutoVibe'}</span>
+                <ArrowRight className="w-4 h-4" />
+              </a>
+            </div>
+          </div>
+        </section>
       </main>
 
       {/* FOOTER */}
