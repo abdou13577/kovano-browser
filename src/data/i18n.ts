@@ -104,7 +104,7 @@ export const COPY: Record<Lang, CopyBundle> = {
       cta: 'Download Free'
     },
     hero: {
-      badge: 'Kovano Browser 2.0 · v6.5.0 · Chromium 161 C++',
+      badge: 'Kovano Browser 2.0 · v6.6.0 · Chromium 161 C++',
       titleLine1: 'The browser that feels',
       titleAccent: 'alive, private, and built for speed.',
       subtitle:
@@ -216,7 +216,7 @@ export const COPY: Record<Lang, CopyBundle> = {
       title: 'Ready in 30 seconds. Completely free.',
       subtitle: 'Choose direct Windows installer (.exe) or 1-click Microsoft Store installation with automatic updates.',
       winDirectTitle: 'Windows Direct Installer',
-      winDirectBadge: 'v6.5.0 · 64-bit (.exe)',
+      winDirectBadge: 'v6.6.0 · 64-bit (.exe)',
       winDirectDesc: 'Standalone installer for Windows 10 & 11. Installs cleanly without Administrator rights or Microsoft account.',
       winDirectBtn: 'Download Setup.exe',
       winDirectSpecs: ['Windows 10 & 11 (x64)', 'Per-user install (no admin needed)', 'Includes .pdf reader association'],
@@ -254,7 +254,7 @@ export const COPY: Record<Lang, CopyBundle> = {
         },
         {
           q: 'When will Kovano Browser be available for macOS?',
-          a: 'Windows 10/11 is our primary live release today (v6.5.0). A dedicated macOS (.dmg) version for Apple Silicon and Intel Macs is next on our roadmap.'
+          a: 'Windows 10/11 is our primary live release today (v6.6.0). A dedicated macOS (.dmg) version for Apple Silicon and Intel Macs is next on our roadmap.'
         }
       ]
     },
@@ -277,7 +277,7 @@ export const COPY: Record<Lang, CopyBundle> = {
       cta: 'تحميل مجاني'
     },
     hero: {
-      badge: 'Kovano Browser 2.0 · الإصدار 6.5.0 · محرك \u2066Chromium 161 C++\u2069',
+      badge: 'Kovano Browser 2.0 · الإصدار 6.6.0 · محرك \u2066Chromium 161 C++\u2069',
       titleLine1: 'المتصفح الذي يجمع بين',
       titleAccent: 'الجمال الحيّ، الخصوصية المطلقة، والسرعة.',
       subtitle:
@@ -389,7 +389,7 @@ export const COPY: Record<Lang, CopyBundle> = {
       title: 'جاهز خلال 30 ثانية. مجاني بالكامل.',
       subtitle: 'اختر التحميل المباشر لويندوز (.exe) بدون متجر، أو التثبيت بضغطة واحدة من متجر مايكروسوفت الرسمي.',
       winDirectTitle: 'مثبّت ويندوز المباشر',
-      winDirectBadge: 'الإصدار 6.5.0 · 64-bit (.exe)',
+      winDirectBadge: 'الإصدار 6.6.0 · 64-bit (.exe)',
       winDirectDesc: 'ملف تثبيت مباشر لويندوز 10 و 11 بدون الحاجة لمتجر مايكروسوفت أو صلاحيات مسؤول.',
       winDirectBtn: 'تحميل Setup.exe مباشرة',
       winDirectSpecs: ['ويندوز 10 و 11 (64-bit)', 'تثبيت سريع بدون صلاحيات Admin', 'يسجّل قارئ ملفات PDF تلقائياً'],
@@ -427,7 +427,7 @@ export const COPY: Record<Lang, CopyBundle> = {
         },
         {
           q: 'متى ستتوفر نسخة حواسيب الماك (macOS)؟',
-          a: 'نسخة ويندوز 10/11 متاحة الآن بالكامل (الإصدار 6.5.0)، ونسخة macOS (.dmg) لأجهزة Apple Silicon و Intel هي خطوتنا القادمة مباشرة.'
+          a: 'نسخة ويندوز 10/11 متاحة الآن بالكامل (الإصدار 6.6.0)، ونسخة macOS (.dmg) لأجهزة Apple Silicon و Intel هي خطوتنا القادمة مباشرة.'
         }
       ]
     },
@@ -450,7 +450,7 @@ export const COPY: Record<Lang, CopyBundle> = {
       cta: 'Kostenlos laden'
     },
     hero: {
-      badge: 'Kovano Browser 2.0 · v6.5.0 · Chromium 161 C++',
+      badge: 'Kovano Browser 2.0 · v6.6.0 · Chromium 161 C++',
       titleLine1: 'Der Browser, der sich',
       titleAccent: 'lebendig, privat und blitzschnell anfühlt.',
       subtitle:
@@ -562,7 +562,7 @@ export const COPY: Record<Lang, CopyBundle> = {
       title: 'In 30 Sekunden startklar. Komplett kostenlos.',
       subtitle: 'Wähle den direkten Windows-Installer (.exe) oder den offiziellen Microsoft Store mit automatischen Updates.',
       winDirectTitle: 'Windows Direkt-Installer',
-      winDirectBadge: 'v6.5.0 · 64-bit (.exe)',
+      winDirectBadge: 'v6.6.0 · 64-bit (.exe)',
       winDirectDesc: 'Eigenständiger Installer für Windows 10 & 11 — ohne Admin-Rechte und ohne Microsoft-Konto.',
       winDirectBtn: 'Setup.exe herunterladen',
       winDirectSpecs: ['Windows 10 & 11 (x64)', 'Ohne Admin-Rechte installierbar', 'Inkl. PDF-Dateizuordnung'],
@@ -596,7 +596,7 @@ export const COPY: Record<Lang, CopyBundle> = {
         },
         {
           q: 'Wann kommt Kovano für macOS?',
-          a: 'Windows 10/11 ist heute live (v6.5.0). Die macOS .dmg-Version ist unser nächster Meilenstein.'
+          a: 'Windows 10/11 ist heute live (v6.6.0). Die macOS .dmg-Version ist unser nächster Meilenstein.'
         }
       ]
     },
@@ -619,7 +619,7 @@ export const COPY: Record<Lang, CopyBundle> = {
       cta: 'Télécharger'
     },
     hero: {
-      badge: 'Kovano Browser 2.0 · v6.5.0 · Chromium 161 C++',
+      badge: 'Kovano Browser 2.0 · v6.6.0 · Chromium 161 C++',
       titleLine1: 'Le navigateur',
       titleAccent: 'vivant, privé et ultra-rapide.',
       subtitle:
@@ -731,7 +731,7 @@ export const COPY: Record<Lang, CopyBundle> = {
       title: 'Prêt en 30 secondes. Totalement gratuit.',
       subtitle: 'Choisissez l’installateur direct Windows (.exe) ou le Microsoft Store officiel avec mises à jour automatiques.',
       winDirectTitle: 'Installateur Direct Windows',
-      winDirectBadge: 'v6.5.0 · 64-bit (.exe)',
+      winDirectBadge: 'v6.6.0 · 64-bit (.exe)',
       winDirectDesc: 'Installateur autonome pour Windows 10 & 11, sans compte Microsoft ni droits administrateur.',
       winDirectBtn: 'Télécharger Setup.exe',
       winDirectSpecs: ['Windows 10 & 11 (x64)', 'Installation sans droits Admin', 'Association .pdf incluse'],
@@ -765,7 +765,7 @@ export const COPY: Record<Lang, CopyBundle> = {
         },
         {
           q: 'Quand sortira la version macOS ?',
-          a: 'Windows 10/11 est disponible dès aujourd’hui (v6.5.0). La version macOS (.dmg) est notre prochaine étape.'
+          a: 'Windows 10/11 est disponible dès aujourd’hui (v6.6.0). La version macOS (.dmg) est notre prochaine étape.'
         }
       ]
     },
